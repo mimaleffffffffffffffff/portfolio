@@ -19,9 +19,7 @@
   }
 
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
   html { scroll-behavior: smooth; }
-
   body {
     background: var(--bg);
     color: var(--ink);
@@ -44,7 +42,6 @@
     backdrop-filter: blur(12px);
     border-bottom: 1px solid var(--line);
   }
-
   .nav-name {
     font-family: 'DM Mono', monospace;
     font-size: 0.78rem;
@@ -54,13 +51,7 @@
     color: var(--ink);
     text-decoration: none;
   }
-
-  .nav-links {
-    display: flex;
-    gap: 2.5rem;
-    list-style: none;
-  }
-
+  .nav-links { display: flex; gap: 2.5rem; list-style: none; }
   .nav-links a {
     font-family: 'DM Mono', monospace;
     font-size: 0.72rem;
@@ -70,7 +61,6 @@
     text-decoration: none;
     transition: color 0.2s;
   }
-
   .nav-links a:hover { color: var(--ink); }
 
   /* HERO */
@@ -82,22 +72,12 @@
     position: relative;
     overflow: hidden;
   }
-
   #heroCanvas {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    pointer-events: none;
-    z-index: 1;
+    position: absolute; inset: 0;
+    width: 100%; height: 100%;
+    pointer-events: none; z-index: 1;
   }
-
-  .hero-content {
-    position: relative;
-    z-index: 2;
-    max-width: 900px;
-  }
-
+  .hero-content { position: relative; z-index: 2; max-width: 900px; }
   .hero-label {
     font-family: 'DM Mono', monospace;
     font-size: 0.72rem;
@@ -109,15 +89,12 @@
     align-items: center;
     gap: 0.75rem;
   }
-
   .hero-label::before {
     content: '';
     display: block;
-    width: 2rem;
-    height: 1px;
+    width: 2rem; height: 1px;
     background: var(--accent);
   }
-
   h1 {
     font-family: 'DM Serif Display', serif;
     font-size: clamp(3.5rem, 8vw, 7rem);
@@ -126,12 +103,7 @@
     letter-spacing: -0.01em;
     margin-bottom: 2rem;
   }
-
-  h1 em {
-    font-style: italic;
-    color: var(--ink-soft);
-  }
-
+  h1 em { font-style: italic; color: var(--ink-soft); }
   .hero-bio {
     max-width: 480px;
     font-size: 1rem;
@@ -139,13 +111,7 @@
     line-height: 1.75;
     margin-bottom: 2.5rem;
   }
-
-  .hero-links {
-    display: flex;
-    gap: 1rem;
-    flex-wrap: wrap;
-  }
-
+  .hero-links { display: flex; gap: 1rem; flex-wrap: wrap; }
   .btn {
     display: inline-flex;
     align-items: center;
@@ -161,36 +127,17 @@
     transition: all 0.2s;
     background: transparent;
   }
-
-  .btn:hover {
-    background: var(--ink);
-    color: var(--bg);
-  }
-
-  .btn-filled {
-    background: var(--accent);
-    border-color: var(--accent);
-    color: white;
-  }
-
-  .btn-filled:hover {
-    background: var(--ink);
-    border-color: var(--ink);
-    color: white;
-  }
+  .btn:hover { background: var(--ink); color: var(--bg); }
+  .btn-filled { background: var(--accent); border-color: var(--accent); color: white; }
+  .btn-filled:hover { background: var(--ink); border-color: var(--ink); color: white; }
 
   /* SCROLL INDICATOR */
   .scroll-hint {
     position: absolute;
-    bottom: 2rem;
-    right: 3rem;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 0.5rem;
-    z-index: 2;
+    bottom: 2rem; right: 3rem;
+    display: flex; flex-direction: column;
+    align-items: center; gap: 0.5rem; z-index: 2;
   }
-
   .scroll-hint span {
     font-family: 'DM Mono', monospace;
     font-size: 0.65rem;
@@ -199,66 +146,41 @@
     color: var(--ink-soft);
     writing-mode: vertical-rl;
   }
-
   .scroll-line {
-    width: 1px;
-    height: 3rem;
+    width: 1px; height: 3rem;
     background: var(--line);
-    position: relative;
-    overflow: hidden;
+    position: relative; overflow: hidden;
   }
-
   .scroll-line::after {
     content: '';
     position: absolute;
-    top: -100%;
-    left: 0;
-    width: 100%;
-    height: 100%;
+    top: -100%; left: 0;
+    width: 100%; height: 100%;
     background: var(--accent);
     animation: scrollDown 2s ease-in-out infinite;
   }
+  @keyframes scrollDown { 0% { top: -100%; } 100% { top: 100%; } }
 
-  @keyframes scrollDown {
-    0% { top: -100%; }
-    100% { top: 100%; }
-  }
-
-  /* SECTION SHELL */
-  section {
-    padding: 6rem 3rem;
-    border-top: 1px solid var(--line);
-  }
-
+  /* SECTIONS */
+  section { padding: 6rem 3rem; border-top: 1px solid var(--line); }
   .section-header {
-    display: flex;
-    align-items: baseline;
-    gap: 1.5rem;
-    margin-bottom: 4rem;
+    display: flex; align-items: baseline;
+    gap: 1.5rem; margin-bottom: 4rem;
   }
-
   .section-num {
     font-family: 'DM Mono', monospace;
     font-size: 0.72rem;
     color: var(--ink-soft);
     letter-spacing: 0.1em;
   }
-
   h2 {
     font-family: 'DM Serif Display', serif;
     font-size: clamp(1.8rem, 4vw, 2.8rem);
-    font-weight: 400;
-    line-height: 1.15;
+    font-weight: 400; line-height: 1.15;
   }
 
-  /* SKILLS STRIP */
-  .skills-strip {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.5rem;
-    margin-bottom: 0;
-  }
-
+  /* SKILLS */
+  .skills-strip { display: flex; flex-wrap: wrap; gap: 0.5rem; }
   .skill-tag {
     font-family: 'DM Mono', monospace;
     font-size: 0.68rem;
@@ -270,20 +192,12 @@
     color: var(--ink-soft);
     transition: all 0.2s;
   }
+  .skill-tag:hover { background: var(--accent-light); border-color: var(--accent); color: var(--accent); }
 
-  .skill-tag:hover {
-    background: var(--accent-light);
-    border-color: var(--accent);
-    color: var(--accent);
-  }
+  /* PROJECTS GRID */
+  .projects-grid { display: flex; flex-direction: column; gap: 2px; }
 
-  /* PROJECTS */
-  .projects-grid {
-    display: flex;
-    flex-direction: column;
-    gap: 2px;
-  }
-
+  /* STANDARD PROJECT CARD */
   .project-card {
     background: var(--card-bg);
     border: 1px solid var(--line);
@@ -291,37 +205,20 @@
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 3rem;
-    opacity: 0;
-    transform: translateY(20px);
+    opacity: 0; transform: translateY(20px);
     transition: opacity 0.6s ease, transform 0.6s ease;
-    position: relative;
-    overflow: hidden;
+    position: relative; overflow: hidden;
   }
-
-  .project-card.visible {
-    opacity: 1;
-    transform: translateY(0);
-  }
-
+  .project-card.visible { opacity: 1; transform: translateY(0); }
   .project-card::before {
     content: '';
-    position: absolute;
-    top: 0; left: 0;
-    width: 3px;
-    height: 0;
+    position: absolute; top: 0; left: 0;
+    width: 3px; height: 0;
     background: var(--accent);
     transition: height 0.4s ease;
   }
-
-  .project-card:hover::before {
-    height: 100%;
-  }
-
-  .project-card:hover {
-    border-color: var(--accent);
-  }
-
-  .project-left {}
+  .project-card:hover::before { height: 100%; }
+  .project-card:hover { border-color: var(--accent); }
 
   .project-index {
     font-family: 'DM Mono', monospace;
@@ -330,234 +227,283 @@
     color: var(--accent);
     text-transform: uppercase;
     margin-bottom: 1rem;
-    display: flex;
-    align-items: center;
-    gap: 0.5rem;
+    display: flex; align-items: center; gap: 0.5rem;
   }
-
   .project-index::before {
     content: '';
-    width: 1.5rem;
-    height: 1px;
-    background: var(--accent);
-    display: block;
+    width: 1.5rem; height: 1px;
+    background: var(--accent); display: block;
   }
-
   h3 {
     font-family: 'DM Serif Display', serif;
-    font-size: 1.6rem;
-    font-weight: 400;
-    line-height: 1.2;
-    margin-bottom: 0.5rem;
+    font-size: 1.6rem; font-weight: 400;
+    line-height: 1.2; margin-bottom: 0.5rem;
   }
-
   .project-meta {
     font-family: 'DM Mono', monospace;
-    font-size: 0.7rem;
-    color: var(--ink-soft);
-    letter-spacing: 0.05em;
-    margin-bottom: 1.5rem;
+    font-size: 0.7rem; color: var(--ink-soft);
+    letter-spacing: 0.05em; margin-bottom: 1.5rem;
   }
-
-  .project-desc {
-    font-size: 0.9rem;
-    color: var(--ink-soft);
-    line-height: 1.75;
-  }
-
-  .project-right {
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-  }
-
-  .tech-list {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.4rem;
-    margin-bottom: 2rem;
-  }
-
+  .project-desc { font-size: 0.9rem; color: var(--ink-soft); line-height: 1.75; }
+  .project-right { display: flex; flex-direction: column; justify-content: space-between; }
+  .tech-list { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 2rem; }
   .tech-tag {
     font-family: 'DM Mono', monospace;
-    font-size: 0.65rem;
-    letter-spacing: 0.07em;
+    font-size: 0.65rem; letter-spacing: 0.07em;
     padding: 0.3rem 0.7rem;
     background: var(--accent-light);
     color: var(--accent);
     border: 1px solid rgba(45, 106, 79, 0.2);
   }
-
   .project-link {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.6rem;
+    display: inline-flex; align-items: center; gap: 0.6rem;
     font-family: 'DM Mono', monospace;
-    font-size: 0.72rem;
-    letter-spacing: 0.1em;
+    font-size: 0.72rem; letter-spacing: 0.1em;
     text-transform: uppercase;
-    color: var(--ink);
-    text-decoration: none;
+    color: var(--ink); text-decoration: none;
     padding-bottom: 0.25rem;
     border-bottom: 1px solid var(--ink);
-    transition: all 0.2s;
-    align-self: flex-start;
+    transition: all 0.2s; align-self: flex-start;
+  }
+  .project-link svg { transition: transform 0.2s; }
+  .project-link:hover { color: var(--accent); border-color: var(--accent); }
+  .project-link:hover svg { transform: translate(3px, -3px); }
+
+  /* EXPANDED PROJECT CARD — Portland */
+  .project-card-expanded {
+    background: var(--card-bg);
+    border: 1px solid var(--line);
+    padding: 3rem;
+    opacity: 0; transform: translateY(20px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+    position: relative; overflow: hidden;
+  }
+  .project-card-expanded.visible { opacity: 1; transform: translateY(0); }
+  .project-card-expanded::before {
+    content: '';
+    position: absolute; top: 0; left: 0;
+    width: 3px; height: 0;
+    background: var(--accent);
+    transition: height 0.4s ease;
+  }
+  .project-card-expanded:hover::before { height: 100%; }
+  .project-card-expanded:hover { border-color: var(--accent); }
+
+  .pex-header {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem; margin-bottom: 2.5rem;
+  }
+  .pex-desc {
+    font-size: 0.9rem; color: var(--ink-soft);
+    line-height: 1.75; margin-bottom: 2rem;
   }
 
-  .project-link svg {
-    transition: transform 0.2s;
+  /* LEED badge */
+  .pex-leed {
+    display: flex; align-items: center;
+    gap: 1.5rem; flex-wrap: wrap;
+    padding: 1.25rem 1.5rem;
+    background: var(--accent-light);
+    border: 1px solid rgba(45, 106, 79, 0.25);
+    margin-bottom: 2rem;
   }
-
-  .project-link:hover {
-    color: var(--accent);
-    border-color: var(--accent);
+  .pex-leed-badge {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.65rem; letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--accent); font-weight: 500;
+    display: flex; align-items: center; gap: 0.5rem;
+    white-space: nowrap;
   }
+  .pex-leed-divider { width: 1px; height: 1.25rem; background: rgba(45,106,79,0.3); }
+  .pex-leed-text { font-size: 0.82rem; color: var(--accent); line-height: 1.5; }
 
-  .project-link:hover svg {
-    transform: translate(3px, -3px);
+  /* Discipline pillars */
+  .pex-pillars {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1px; background: var(--line);
+    border: 1px solid var(--line);
+    margin-bottom: 2.5rem;
   }
+  .pex-pillar {
+    background: var(--bg);
+    padding: 1.5rem 1.75rem;
+    transition: background 0.2s;
+  }
+  .pex-pillar:hover { background: var(--accent-light); }
+  .pex-pillar-label {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.65rem; letter-spacing: 0.14em;
+    text-transform: uppercase; color: var(--accent);
+    margin-bottom: 0.6rem;
+    display: flex; align-items: center; gap: 0.5rem;
+  }
+  .pex-pillar-label::before {
+    content: ''; width: 1rem; height: 1px;
+    background: var(--accent); display: block;
+  }
+  .pex-pillar-title {
+    font-family: 'DM Serif Display', serif;
+    font-size: 1.05rem; font-weight: 400;
+    margin-bottom: 0.5rem; line-height: 1.25;
+  }
+  .pex-pillar-desc { font-size: 0.8rem; color: var(--ink-soft); line-height: 1.65; }
 
-  /* ABOUT / EXPERIENCE */
+  /* Sheet thumbnails */
+  .pex-sheets {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 8px; margin-bottom: 2rem;
+  }
+  .pex-sheet {
+    position: relative; overflow: hidden;
+    border: 1px solid var(--line);
+    cursor: pointer;
+    aspect-ratio: 1.41 / 1;
+    background: var(--tag-bg);
+    transition: border-color 0.2s, transform 0.2s;
+  }
+  .pex-sheet:hover { border-color: var(--accent); transform: translateY(-2px); }
+  .pex-sheet img {
+    width: 100%; height: 100%;
+    object-fit: cover; display: block;
+    transition: transform 0.4s ease;
+  }
+  .pex-sheet:hover img { transform: scale(1.04); }
+  .pex-sheet-caption {
+    position: absolute; bottom: 0; left: 0; right: 0;
+    background: rgba(26,25,22,0.78);
+    backdrop-filter: blur(4px);
+    padding: 0.4rem 0.6rem;
+    font-family: 'DM Mono', monospace;
+    font-size: 0.58rem; letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.85);
+    transform: translateY(100%);
+    transition: transform 0.25s ease;
+  }
+  .pex-sheet:hover .pex-sheet-caption { transform: translateY(0); }
+
+  /* Footer meta */
+  .pex-footer {
+    display: flex; align-items: flex-end;
+    justify-content: space-between;
+    gap: 2rem; flex-wrap: wrap;
+  }
+  .pex-footer-meta {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.68rem; color: var(--ink-soft);
+    letter-spacing: 0.06em; line-height: 1.9;
+  }
+  .pex-footer-meta strong { color: var(--ink); font-weight: 500; }
+
+  /* LIGHTBOX */
+  .lightbox {
+    position: fixed; inset: 0; z-index: 9999;
+    background: rgba(26,25,22,0.93);
+    backdrop-filter: blur(8px);
+    display: flex; align-items: center; justify-content: center;
+    opacity: 0; pointer-events: none;
+    transition: opacity 0.3s ease;
+  }
+  .lightbox.open { opacity: 1; pointer-events: all; }
+  .lightbox-inner {
+    position: relative;
+    max-width: 92vw; max-height: 88vh;
+    display: flex; flex-direction: column;
+    align-items: center; gap: 1rem;
+  }
+  .lightbox-inner img {
+    max-width: 100%; max-height: 80vh;
+    object-fit: contain;
+    border: 1px solid rgba(255,255,255,0.1);
+    display: block;
+  }
+  .lightbox-caption {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.7rem; letter-spacing: 0.12em;
+    text-transform: uppercase; color: rgba(255,255,255,0.55);
+    text-align: center;
+  }
+  .lightbox-close {
+    position: absolute; top: -2.5rem; right: 0;
+    background: none; border: none; cursor: pointer;
+    color: rgba(255,255,255,0.6);
+    font-family: 'DM Mono', monospace;
+    font-size: 0.7rem; letter-spacing: 0.1em;
+    text-transform: uppercase;
+    display: flex; align-items: center; gap: 0.4rem;
+    transition: color 0.2s;
+  }
+  .lightbox-close:hover { color: white; }
+  .lightbox-nav {
+    position: absolute; top: 50%; transform: translateY(-50%);
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.15);
+    color: white; cursor: pointer;
+    width: 2.5rem; height: 2.5rem;
+    display: flex; align-items: center; justify-content: center;
+    transition: background 0.2s;
+  }
+  .lightbox-nav:hover { background: rgba(255,255,255,0.18); }
+  .lightbox-nav.prev { left: -3.5rem; }
+  .lightbox-nav.next { right: -3.5rem; }
+
+  /* ABOUT */
   .about-grid {
     display: grid;
     grid-template-columns: 1fr 1.5fr;
-    gap: 5rem;
-    align-items: start;
+    gap: 5rem; align-items: start;
   }
-
-  .about-left h2 {
-    margin-bottom: 1.5rem;
-  }
-
-  .about-text {
-    font-size: 0.95rem;
-    color: var(--ink-soft);
-    line-height: 1.8;
-    margin-bottom: 2rem;
-  }
-
-  .exp-list {
-    display: flex;
-    flex-direction: column;
-    gap: 0;
-  }
-
+  .about-text { font-size: 0.95rem; color: var(--ink-soft); line-height: 1.8; margin-bottom: 2rem; }
+  .exp-list { display: flex; flex-direction: column; }
   .exp-item {
-    padding: 1.5rem 0;
-    border-bottom: 1px solid var(--line);
-    display: grid;
-    grid-template-columns: auto 1fr;
-    gap: 1.5rem;
-    align-items: start;
+    padding: 1.5rem 0; border-bottom: 1px solid var(--line);
+    display: grid; grid-template-columns: auto 1fr;
+    gap: 1.5rem; align-items: start;
   }
-
   .exp-dot {
-    width: 8px;
-    height: 8px;
-    border-radius: 50%;
-    background: var(--accent);
-    margin-top: 0.45rem;
-    flex-shrink: 0;
+    width: 8px; height: 8px; border-radius: 50%;
+    background: var(--accent); margin-top: 0.45rem; flex-shrink: 0;
   }
-
-  .exp-content {}
-
-  .exp-role {
-    font-size: 0.95rem;
-    font-weight: 500;
-    margin-bottom: 0.2rem;
-  }
-
+  .exp-role { font-size: 0.95rem; font-weight: 500; margin-bottom: 0.2rem; }
   .exp-company {
-    font-family: 'DM Mono', monospace;
-    font-size: 0.7rem;
-    color: var(--ink-soft);
-    letter-spacing: 0.05em;
-    margin-bottom: 0.5rem;
+    font-family: 'DM Mono', monospace; font-size: 0.7rem;
+    color: var(--ink-soft); letter-spacing: 0.05em; margin-bottom: 0.5rem;
   }
-
-  .exp-desc {
-    font-size: 0.85rem;
-    color: var(--ink-soft);
-    line-height: 1.65;
-  }
+  .exp-desc { font-size: 0.85rem; color: var(--ink-soft); line-height: 1.65; }
 
   /* CONTACT */
-  .contact-inner {
-    max-width: 600px;
-  }
-
-  .contact-inner h2 {
-    margin-bottom: 1rem;
-  }
-
-  .contact-sub {
-    font-size: 0.95rem;
-    color: var(--ink-soft);
-    margin-bottom: 2.5rem;
-  }
-
-  .contact-links {
-    display: flex;
-    flex-direction: column;
-    gap: 0;
-  }
-
+  .contact-inner { max-width: 600px; }
+  .contact-sub { font-size: 0.95rem; color: var(--ink-soft); margin-bottom: 2.5rem; }
+  .contact-links { display: flex; flex-direction: column; }
   .contact-row {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 1.2rem 0;
-    border-bottom: 1px solid var(--line);
-    text-decoration: none;
-    color: var(--ink);
-    transition: padding-left 0.2s;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 1.2rem 0; border-bottom: 1px solid var(--line);
+    text-decoration: none; color: var(--ink); transition: padding-left 0.2s;
   }
-
-  .contact-row:hover {
-    padding-left: 0.5rem;
-  }
-
-  .contact-row:hover .contact-row-label {
-    color: var(--accent);
-  }
-
+  .contact-row:hover { padding-left: 0.5rem; }
+  .contact-row:hover .contact-row-label { color: var(--accent); }
   .contact-row-label {
-    font-family: 'DM Mono', monospace;
-    font-size: 0.78rem;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-    transition: color 0.2s;
+    font-family: 'DM Mono', monospace; font-size: 0.78rem;
+    letter-spacing: 0.1em; text-transform: uppercase; transition: color 0.2s;
   }
-
-  .contact-row-value {
-    font-size: 0.9rem;
-    color: var(--ink-soft);
-  }
+  .contact-row-value { font-size: 0.9rem; color: var(--ink-soft); }
 
   /* FOOTER */
   footer {
-    padding: 2rem 3rem;
-    border-top: 1px solid var(--line);
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+    padding: 2rem 3rem; border-top: 1px solid var(--line);
+    display: flex; justify-content: space-between; align-items: center;
   }
-
   footer p {
-    font-family: 'DM Mono', monospace;
-    font-size: 0.68rem;
-    color: var(--ink-soft);
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
+    font-family: 'DM Mono', monospace; font-size: 0.68rem;
+    color: var(--ink-soft); letter-spacing: 0.08em; text-transform: uppercase;
   }
 
   /* ANIMATIONS */
-  @keyframes fadeUp {
-    from { opacity: 0; transform: translateY(30px); }
-    to { opacity: 1; transform: translateY(0); }
-  }
-
+  @keyframes fadeUp { from { opacity:0; transform:translateY(30px); } to { opacity:1; transform:translateY(0); } }
   .hero-label { animation: fadeUp 0.7s ease 0.1s both; }
   h1 { animation: fadeUp 0.7s ease 0.25s both; }
   .hero-bio { animation: fadeUp 0.7s ease 0.4s both; }
@@ -569,10 +515,16 @@
     .hero, section { padding-left: 1.5rem; padding-right: 1.5rem; }
     .hero { padding-bottom: 4rem; }
     .project-card { grid-template-columns: 1fr; padding: 2rem; }
+    .project-card-expanded { padding: 2rem; }
+    .pex-header { grid-template-columns: 1fr; gap: 1.5rem; }
+    .pex-pillars { grid-template-columns: 1fr; }
+    .pex-sheets { grid-template-columns: repeat(2, 1fr); }
     .about-grid { grid-template-columns: 1fr; gap: 3rem; }
     .nav-links { display: none; }
     footer { padding: 1.5rem; flex-direction: column; gap: 0.5rem; text-align: center; }
     .scroll-hint { right: 1.5rem; }
+    .lightbox-nav.prev { left: -0.75rem; }
+    .lightbox-nav.next { right: -0.75rem; }
   }
 </style>
 </head>
@@ -589,7 +541,7 @@
 </nav>
 
 <!-- HERO -->
-<section class="hero" id="hero" style="border-top: none; padding-top: 0;">
+<section class="hero" id="hero" style="border-top:none;padding-top:0;">
   <canvas id="heroCanvas"></canvas>
   <div class="hero-content">
     <div class="hero-label">Portfolio — GIS, WebGIS & Data Analytics</div>
@@ -678,7 +630,7 @@
         <a href="https://lookerstudio.google.com/u/0/reporting/635d5321-5482-4e6c-93ab-7e1a96bed517/page/p_r69319lisd"
            target="_blank" class="project-link">
           Open Dashboard
-          <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
             <path d="M1 11L11 1M11 1H4M11 1V8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
           </svg>
         </a>
@@ -712,39 +664,134 @@
         <a href="https://mimaleffffffffffffffff.github.io/milan-mobility-dashboard/"
            target="_blank" class="project-link">
           Open WebGIS
-          <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
             <path d="M1 11L11 1M11 1H4M11 1V8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
           </svg>
         </a>
       </div>
     </div>
 
+    <!-- PROJECT 3 — Portland Studio -->
+    <div class="project-card-expanded" data-observe>
+
+      <div class="pex-header">
+        <div>
+          <div class="project-index">03 — MSc Studio · Politecnico di Torino · 2023–2024</div>
+          <h3>Climate-Responsive Urban Development<br>
+            <em style="font-family:'DM Serif Display',serif;font-style:italic;color:var(--ink-soft);font-size:inherit;">Portland, Oregon</em>
+          </h3>
+          <p class="project-meta">Academic Studio · ArcGIS Pro · QGIS · SWMM · AutoCAD · LEED ND</p>
+        </div>
+        <div style="display:flex;flex-direction:column;justify-content:flex-start;">
+          <div class="tech-list">
+            <span class="tech-tag">ArcGIS Pro</span>
+            <span class="tech-tag">QGIS</span>
+            <span class="tech-tag">AutoCAD</span>
+            <span class="tech-tag">SWMM</span>
+            <span class="tech-tag">Python</span>
+            <span class="tech-tag">GeoPandas</span>
+            <span class="tech-tag">Google Earth Engine</span>
+            <span class="tech-tag">LEED ND</span>
+            <span class="tech-tag">Köppen Climate Analysis</span>
+            <span class="tech-tag">PostGIS</span>
+            <span class="tech-tag">LiDAR / DEM</span>
+            <span class="tech-tag">OpenStreetMap</span>
+          </div>
+        </div>
+      </div>
+
+      <p class="pex-desc">
+        Multi-disciplinary MSc studio focused on the climate-responsive redesign of a 2.4-acre mixed-use site in Portland, Oregon — a city facing compounding climate threats including floods, urban heat islands, and landslide risk. The project integrates urban planning, ecological systems design, and hydrological engineering into a coherent spatial proposal, evaluated and optimised against LEED for Neighborhood Development criteria. The site accommodates commercial, affordable, and mixed residential typologies while embedding a full suite of climate mitigation and adaptation strategies: photovoltaic roof systems, bio-retention cells, SWMM-modelled stormwater networks, and a species-level vegetation scheme quantified for ecosystem services.
+      </p>
+
+      <div class="pex-leed">
+        <div class="pex-leed-badge">
+          <svg width="15" height="15" viewBox="0 0 15 15" fill="none">
+            <path d="M7.5 1L9.5 5.5L14.5 6.2L11 9.5L11.9 14.5L7.5 12.1L3.1 14.5L4 9.5L0.5 6.2L5.5 5.5L7.5 1Z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/>
+          </svg>
+          LEED ND Framework
+        </div>
+        <div class="pex-leed-divider"></div>
+        <p class="pex-leed-text">
+          Evaluated across site selection, compact development, community resources, rainwater management, solar readiness, indoor &amp; outdoor water use, and green infrastructure — all scored against LEED Neighborhood Development criteria with documented strategies per credit.
+        </p>
+      </div>
+
+      <div class="pex-pillars">
+        <div class="pex-pillar">
+          <div class="pex-pillar-label">Climate Planning</div>
+          <div class="pex-pillar-title">Urban Planning &amp; Site Design</div>
+          <p class="pex-pillar-desc">Spatial assessment of the Portland site against LEED ND development standards. Defined three building typologies — CM3 commercial-mixed, RM row houses, RM1 single-family — with massing, circulation, and floor plan configurations. Deployed five climate action categories through a structured SPCC matrix linking macro climate analysis, ecological considerations, and hydrological measures at site scale: clean energy generation, stormwater management, building efficiency, soil erosion control, and rainwater harvesting.</p>
+        </div>
+        <div class="pex-pillar">
+          <div class="pex-pillar-label">Ecology &amp; Landscape</div>
+          <div class="pex-pillar-title">Ecological Framework &amp; Vegetation Scheme</div>
+          <p class="pex-pillar-desc">Macro-to-micro ecological analysis covering Portland's Mediterranean Csb climate, urban heat vulnerability index, flood susceptibility, existing tree canopy coverage, and ecological corridor connectivity. Produced a detailed vegetation scheme across all three development zones with 8 native tree species and 8 shrub/grass species selected for carbon sequestration, stormwater retention, wildlife habitat value, and soil stabilisation — each quantified for CO₂, energy, stormwater, and air quality benefits per tree location.</p>
+        </div>
+        <div class="pex-pillar">
+          <div class="pex-pillar-label">Hydrology</div>
+          <div class="pex-pillar-title">Pre &amp; Post Development SWMM Modelling</div>
+          <p class="pex-pillar-desc">SWMM-based stormwater modelling across three progressive scenarios: natural baseline (impervious = 0%), proposed development without LID (impervious = 45%), and full LID integration. Peak runoff reduced from 95.68 to 32.42 LPS; total runoff from 1.42 to 0.24 LPS through green roofs, bio-retention cells, dry wells, rain gardens, permeable pavements, and underground sand filters — all dimensioned and spatially distributed across sub-catchments to satisfy LEED rainwater management credits.</p>
+        </div>
+      </div>
+
+      <!-- Sheet thumbnails — images must be in the same folder as index.html -->
+      <div class="pex-sheets" id="portlandSheets">
+        <div class="pex-sheet" data-sheet="0">
+          <img src="01_Sheet.jpg" alt="Sheet 01 — Climate Planning: Vision & Site" loading="lazy">
+          <div class="pex-sheet-caption">01 — Climate Planning: Vision &amp; Site</div>
+        </div>
+        <div class="pex-sheet" data-sheet="1">
+          <img src="01_Sheet2.jpg" alt="Sheet 01b — Floor Plans, Sections & Streetscapes" loading="lazy">
+          <div class="pex-sheet-caption">01b — Floor Plans &amp; Sections</div>
+        </div>
+        <div class="pex-sheet" data-sheet="2">
+          <img src="02_Sheet.jpg" alt="Sheet 02 — Ecological Framework" loading="lazy">
+          <div class="pex-sheet-caption">02 — Ecological Framework</div>
+        </div>
+        <div class="pex-sheet" data-sheet="3">
+          <img src="02_Sheet2.jpg" alt="Sheet 02b — Vegetation Scheme & Tree Data" loading="lazy">
+          <div class="pex-sheet-caption">02b — Vegetation Scheme</div>
+        </div>
+        <div class="pex-sheet" data-sheet="4">
+          <img src="03_Sheet.jpg" alt="Sheet 03 — Hydrological Assessment" loading="lazy">
+          <div class="pex-sheet-caption">03 — Hydrological Assessment</div>
+        </div>
+      </div>
+
+      <div class="pex-footer">
+        <div class="pex-footer-meta">
+          <div><strong>Institution</strong> &nbsp; Politecnico di Torino — MSc Territorial, Environmental, Urban &amp; Landscape Planning</div>
+          <div><strong>Studio</strong> &nbsp; 01RVQA — Climate Planning · Ecology · Hydrology Assessment</div>
+          <div><strong>Professors</strong> &nbsp; M. Tiepolo · C. De Lima Amaral · M. Bonano · D. Canone · S. Ferrari · G. Mandrone</div>
+          <div><strong>Group 16</strong> &nbsp; Chingkhuba Langolliakpam · Rakh Hemant · Prithvi Tanvi · Ahvar Mohammad Hossein</div>
+          <div><strong>Delivered</strong> &nbsp; January – February 2024 &nbsp;·&nbsp; Portland, Oregon USA</div>
+        </div>
+      </div>
+
+    </div>
+    <!-- END PROJECT 3 -->
+
   </div>
 </section>
 
-<!-- ABOUT / EXPERIENCE -->
+<!-- ABOUT -->
 <section id="about">
   <div class="about-grid">
     <div class="about-left">
-      <div class="section-header" style="margin-bottom: 1.5rem;">
+      <div class="section-header" style="margin-bottom:1.5rem;">
         <span class="section-num">03</span>
         <h2>About</h2>
       </div>
-      <p class="about-text">
-        GIS Specialist with hands-on experience managing, integrating, and validating geospatial data, developing ETL workflows with SQL and Python, and deploying GIS platforms including ArcGIS Pro and QGIS.
-      </p>
-      <p class="about-text">
-        Focused on data-driven solutions, spatial database management with PostGIS, and building WebGIS applications — from frontend interfaces to backend REST APIs. Currently based in Torino, Italy.
-      </p>
-      <p class="about-text">
-        MSc in Territorial, Environmental, Urban and Landscape Planning from Politecnico di Torino. BSc in Geomatics Engineering from K.N. Toosi University of Technology (GPA 3.8/4.0).
-      </p>
-      <div class="hero-links" style="margin-top: 1rem;">
+      <p class="about-text">GIS Specialist with hands-on experience managing, integrating, and validating geospatial data, developing ETL workflows with SQL and Python, and deploying GIS platforms including ArcGIS Pro and QGIS.</p>
+      <p class="about-text">Focused on data-driven solutions, spatial database management with PostGIS, and building WebGIS applications — from frontend interfaces to backend REST APIs. Currently based in Torino, Italy.</p>
+      <p class="about-text">MSc in Territorial, Environmental, Urban and Landscape Planning from Politecnico di Torino. BSc in Geomatics Engineering from K.N. Toosi University of Technology (GPA 3.8/4.0).</p>
+      <div class="hero-links" style="margin-top:1rem;">
         <a href="mailto:mhahvar22@gmail.com" class="btn btn-filled">Get in touch</a>
       </div>
     </div>
     <div class="about-right">
-      <div class="section-header" style="margin-bottom: 1.5rem;">
+      <div class="section-header" style="margin-bottom:1.5rem;">
         <span class="section-num">&nbsp;</span>
         <h2>Experience</h2>
       </div>
@@ -781,7 +828,7 @@
 <!-- CONTACT -->
 <section id="contact">
   <div class="contact-inner">
-    <div class="section-header" style="margin-bottom: 1rem;">
+    <div class="section-header" style="margin-bottom:1rem;">
       <span class="section-num">04</span>
       <h2>Contact</h2>
     </div>
@@ -799,7 +846,7 @@
         <span class="contact-row-label">Phone</span>
         <span class="contact-row-value">+39 351 505 6888</span>
       </a>
-      <div class="contact-row" style="cursor: default;">
+      <div class="contact-row" style="cursor:default;">
         <span class="contact-row-label">Location</span>
         <span class="contact-row-value">Torino, Italy</span>
       </div>
@@ -813,8 +860,32 @@
   <p>GIS Developer · Geospatial Data Analyst · Urban Planner</p>
 </footer>
 
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
+  <div class="lightbox-inner">
+    <button class="lightbox-close" id="lbClose">
+      <svg width="10" height="10" viewBox="0 0 10 10" fill="none">
+        <path d="M1 1L9 9M9 1L1 9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+      </svg>
+      Close
+    </button>
+    <button class="lightbox-nav prev" id="lbPrev" aria-label="Previous">
+      <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+        <path d="M9 2L4 7L9 12" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </button>
+    <img id="lbImg" src="" alt="">
+    <button class="lightbox-nav next" id="lbNext" aria-label="Next">
+      <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+        <path d="M5 2L10 7L5 12" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </button>
+    <div class="lightbox-caption" id="lbCaption"></div>
+  </div>
+</div>
+
 <script>
-  // Intersection observer for project cards
+  // Intersection observer
   const cards = document.querySelectorAll('[data-observe]');
   const observer = new IntersectionObserver((entries) => {
     entries.forEach((entry, i) => {
@@ -823,8 +894,59 @@
         observer.unobserve(entry.target);
       }
     });
-  }, { threshold: 0.1 });
+  }, { threshold: 0.05 });
   cards.forEach(c => observer.observe(c));
+</script>
+
+<script>
+  // Lightbox
+  const sheets = [
+    { src: '01_Sheet.jpg',  caption: '01 — Climate Planning: Vision & Site Location' },
+    { src: '01_Sheet2.jpg', caption: '01b — Climate Planning: Floor Plans, Sections & Streetscapes' },
+    { src: '02_Sheet.jpg',  caption: '02 — Ecology: Macro-to-Micro Ecological Framework' },
+    { src: '02_Sheet2.jpg', caption: '02b — Ecology: Vegetation Scheme & Tree Data' },
+    { src: '03_Sheet.jpg',  caption: '03 — Hydrology: Pre & Post Development SWMM Assessment' },
+  ];
+  let current = 0;
+  const lb      = document.getElementById('lightbox');
+  const lbImg   = document.getElementById('lbImg');
+  const lbCap   = document.getElementById('lbCaption');
+  const lbClose = document.getElementById('lbClose');
+  const lbPrev  = document.getElementById('lbPrev');
+  const lbNext  = document.getElementById('lbNext');
+
+  function openLightbox(idx) {
+    current = idx;
+    lbImg.src = sheets[current].src;
+    lbImg.alt = sheets[current].caption;
+    lbCap.textContent = sheets[current].caption;
+    lb.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeLightbox() {
+    lb.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  function navigate(dir) {
+    current = (current + dir + sheets.length) % sheets.length;
+    lbImg.src = sheets[current].src;
+    lbImg.alt = sheets[current].caption;
+    lbCap.textContent = sheets[current].caption;
+  }
+
+  document.querySelectorAll('#portlandSheets .pex-sheet').forEach(el => {
+    el.addEventListener('click', () => openLightbox(parseInt(el.dataset.sheet)));
+  });
+  lbClose.addEventListener('click', closeLightbox);
+  lbPrev.addEventListener('click', () => navigate(-1));
+  lbNext.addEventListener('click', () => navigate(1));
+  lb.addEventListener('click', e => { if (e.target === lb) closeLightbox(); });
+  document.addEventListener('keydown', e => {
+    if (!lb.classList.contains('open')) return;
+    if (e.key === 'Escape')     closeLightbox();
+    if (e.key === 'ArrowLeft')  navigate(-1);
+    if (e.key === 'ArrowRight') navigate(1);
+  });
 </script>
 
 <script>
@@ -832,11 +954,9 @@
   const canvas = document.getElementById('heroCanvas');
   const gl = canvas.getContext('webgl', { antialias: true, alpha: false });
   if (!gl) return;
-
   const VS = `attribute vec2 a; void main(){ gl_Position=vec4(a,0.,1.); }`;
   const FS = `precision mediump float;
-uniform vec2 u_res;
-uniform float u_t;
+uniform vec2 u_res; uniform float u_t;
 float noise(vec2 p){
   vec2 i=floor(p);vec2 f=fract(p);f=f*f*(3.-2.*f);
   float a=fract(sin(dot(i,vec2(127.1,311.7)))*43758.5);
@@ -846,47 +966,34 @@ float noise(vec2 p){
   return mix(mix(a,b,f.x),mix(c,d,f.x),f.y);
 }
 void main(){
-  vec2 uv=gl_FragCoord.xy/u_res;
-  float t=u_t*0.05;
-  float h=0.;
+  vec2 uv=gl_FragCoord.xy/u_res; float t=u_t*0.05; float h=0.;
   h+=noise(uv*2.2+vec2(t*0.4,t*0.3))*0.55;
   h+=noise(uv*4.8+vec2(t*0.6,t*0.2))*0.28;
   h+=noise(uv*9.5+vec2(t*0.3,t*0.5))*0.12;
-  float line=abs(sin(h*22.0));
-  float v=smoothstep(0.09,0.0,line);
-  vec3 base=vec3(0.957,0.945,0.925);
-  vec3 inkCol=vec3(0.176,0.416,0.310);
+  float line=abs(sin(h*22.0)); float v=smoothstep(0.09,0.0,line);
+  vec3 base=vec3(0.957,0.945,0.925); vec3 inkCol=vec3(0.176,0.416,0.310);
   gl_FragColor=vec4(mix(base,inkCol,v*0.18),1.0);
 }`;
-
   function compileShader(src, type) {
     const s = gl.createShader(type);
-    gl.shaderSource(s, src);
-    gl.compileShader(s);
-    return s;
+    gl.shaderSource(s, src); gl.compileShader(s); return s;
   }
-
   const prog = gl.createProgram();
   gl.attachShader(prog, compileShader(VS, gl.VERTEX_SHADER));
   gl.attachShader(prog, compileShader(FS, gl.FRAGMENT_SHADER));
   gl.linkProgram(prog);
-
   const buf = gl.createBuffer();
   gl.bindBuffer(gl.ARRAY_BUFFER, buf);
   gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1,-1,1,-1,-1,1,1,1]), gl.STATIC_DRAW);
-
   const aLoc = gl.getAttribLocation(prog, 'a');
   const uRes = gl.getUniformLocation(prog, 'u_res');
   const uT   = gl.getUniformLocation(prog, 'u_t');
-
   function resize() {
     const dpr = window.devicePixelRatio || 1;
     canvas.width  = canvas.offsetWidth  * dpr;
     canvas.height = canvas.offsetHeight * dpr;
   }
-  resize();
-  window.addEventListener('resize', resize);
-
+  resize(); window.addEventListener('resize', resize);
   let frame = 0;
   function loop() {
     gl.viewport(0, 0, canvas.width, canvas.height);
@@ -897,8 +1004,7 @@ void main(){
     gl.uniform2f(uRes, canvas.width, canvas.height);
     gl.uniform1f(uT, frame * 0.016);
     gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
-    frame++;
-    requestAnimationFrame(loop);
+    frame++; requestAnimationFrame(loop);
   }
   loop();
 })();
